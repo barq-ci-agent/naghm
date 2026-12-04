@@ -301,9 +301,9 @@ function vSub(){
   const price=S.settings.monthly_price||'30',num=S.settings.wallet_number||'',wn=S.settings.wallet_name||'فودافون كاش';
   const pend=S.sub.find(x=>x.status==='pending');
   V().innerHTML=`<h1>نغم بريميوم</h1><div class="box"><div class="price">${esc(price)} <small class="mut" style="font-size:16px">جنيه / شهر</small></div>
-   <div class="prem-item">✅ <span>تحميل الأغاني للاستماع بدون نت</span></div>
-   <div class="prem-item">✅ <span>بلايليستات بلا حدود (المجاني: ${FREE_PLAYLISTS})</span></div>
-   <div class="prem-item">✅ <span>دعم الفنانين المستقلين</span></div></div>
+   <div class="prem-item">✓ <span>تحميل الأغاني للاستماع بدون نت</span></div>
+   <div class="prem-item">✓ <span>بلايليستات بلا حدود (المجاني: ${FREE_PLAYLISTS})</span></div>
+   <div class="prem-item">✓ <span>دعم الفنانين المستقلين</span></div></div>
    ${S.premium?`<div class="box"><b class="ok">اشتراكك شغال ✓</b></div>`:
     pend?`<div class="box"><b>طلبك قيد المراجعة</b><p class="mut">هنفعّل اشتراكك أول ما نتأكد من التحويل. كود التحويل: <span dir="ltr">${esc(pend.payment_ref)}</span></p></div>`:
     `<div class="box"><h3>إزاي تشترك</h3><ol style="line-height:2;padding-inline-start:20px;margin:0"><li>حوّل <b>${esc(price)} جنيه</b> على ${esc(wn)}: <b dir="ltr" style="user-select:all">${esc(num)}</b> <button class="btn sm sec" id="cp">نسخ</button></li>
